@@ -1,0 +1,373 @@
+{
+ "memos": {
+  "card-limit": {
+   "limits": [
+    {
+     "kind": "version",
+     "values": [
+      "2.3"
+     ],
+     "quote": "Version 2.3 suggests a new credit limit for people who already hold one of our cards."
+    },
+    {
+     "kind": "allowed_purposes",
+     "values": [
+      "change a card limit"
+     ],
+     "quote": "The model may be used to raise or lower the limit on an existing card. It must not be used to approve new cards."
+    },
+    {
+     "kind": "allowed_provinces",
+     "values": [
+      "Ontario",
+      "Alberta",
+      "British Columbia"
+     ],
+     "quote": "It is approved for customers in Ontario, Alberta and British Columbia"
+    },
+    {
+     "kind": "person_above_amount",
+     "values": [
+      "5000"
+     ],
+     "quote": "A credit officer must decide every request above $5,000."
+    },
+    {
+     "kind": "person_for_group",
+     "values": [
+      "student"
+     ],
+     "quote": "Student accounts must always be decided by a person."
+    },
+    {
+     "kind": "allowed_data",
+     "values": [
+      "credit bureau file",
+      "account history",
+      "stated income"
+     ],
+     "quote": "Approved data sources are the credit bureau file, account history and stated income."
+    },
+    {
+     "kind": "review_due",
+     "values": [
+      "2027-01-31"
+     ],
+     "quote": "The next review is due by 31 January 2027."
+    },
+    {
+     "kind": "cannot_check",
+     "values": [],
+     "quote": "Branch staff should be told this before they use it."
+    }
+   ],
+   "facts": [
+    {
+     "fact": "model_id",
+     "quote": "Model ID: M-014."
+    },
+    {
+     "fact": "version",
+     "quote": "Version 2.3"
+    },
+    {
+     "fact": "developer",
+     "quote": "It was built in house by the Credit Analytics team."
+    },
+    {
+     "fact": "risk_rating",
+     "quote": "Model risk rating: High."
+    },
+    {
+     "fact": "owner",
+     "quote": "The model owner is Dana Whitfield, Cards."
+    },
+    {
+     "fact": "approved_uses",
+     "quote": "The model may be used to raise or lower the limit on an existing card."
+    },
+    {
+     "fact": "data_sources",
+     "quote": "Approved data sources are the credit bureau file, account history and stated income."
+    },
+    {
+     "fact": "reviewer",
+     "quote": "Reviewed by Priya Raman, Model Validation"
+    },
+    {
+     "fact": "review_date",
+     "quote": "on 12 January 2026"
+    },
+    {
+     "fact": "approver",
+     "quote": "Approved by the Model Risk Committee."
+    },
+    {
+     "fact": "live_date",
+     "quote": "The model went live on 2 February 2026."
+    },
+    {
+     "fact": "next_review",
+     "quote": "The next review is due by 31 January 2027."
+    },
+    {
+     "fact": "limitations",
+     "quote": "The model is less accurate for customers with under one year of history."
+    }
+   ]
+  },
+  "fraud-screen": {
+   "limits": [
+    {
+     "kind": "version",
+     "values": [
+      "5.1"
+     ],
+     "quote": "Version 5.1 scores card payments and holds the ones that look like fraud."
+    },
+    {
+     "kind": "allowed_purposes",
+     "values": [
+      "hold a card payment"
+     ],
+     "quote": "The model may be used to hold a card payment for checking."
+    },
+    {
+     "kind": "allowed_data",
+     "values": [
+      "payment details",
+      "device information",
+      "account history"
+     ],
+     "quote": "Approved data sources are payment details, device information and account history."
+    },
+    {
+     "kind": "review_due",
+     "values": [
+      "2026-05-31"
+     ],
+     "quote": "The next review is due by 31 May 2026."
+    },
+    {
+     "kind": "settings_fixed",
+     "values": [],
+     "quote": "The vendor must not retrain or adjust the model without approval."
+    },
+    {
+     "kind": "scores_stable",
+     "values": [],
+     "quote": "Score patterns should stay close to those seen at approval."
+    },
+    {
+     "kind": "cannot_check",
+     "values": [],
+     "quote": "Only a fraud analyst may close a customer's account."
+    }
+   ],
+   "facts": [
+    {
+     "fact": "model_id",
+     "quote": "Model ID: M-022."
+    },
+    {
+     "fact": "version",
+     "quote": "Version 5.1"
+    },
+    {
+     "fact": "developer",
+     "quote": "The vendor is Northgate Analytics."
+    },
+    {
+     "fact": "risk_rating",
+     "quote": "Model risk rating: High."
+    },
+    {
+     "fact": "owner",
+     "quote": "The model owner is Luis Ferreira, Payments."
+    },
+    {
+     "fact": "approved_uses",
+     "quote": "The model may be used to hold a card payment for checking."
+    },
+    {
+     "fact": "data_sources",
+     "quote": "Approved data sources are payment details, device information and account history."
+    },
+    {
+     "fact": "reviewer",
+     "quote": "Reviewed by Tomas Eklund, Model Validation"
+    },
+    {
+     "fact": "review_date",
+     "quote": "on 20 May 2025"
+    },
+    {
+     "fact": "approver",
+     "quote": "Approved by the Model Risk Committee."
+    },
+    {
+     "fact": "live_date",
+     "quote": "The model went live on 16 June 2025."
+    },
+    {
+     "fact": "next_review",
+     "quote": "The next review is due by 31 May 2026."
+    },
+    {
+     "fact": "limitations",
+     "quote": "The vendor must not retrain or adjust the model without approval."
+    }
+   ]
+  },
+  "complaint-sorter": {
+   "limits": [
+    {
+     "kind": "version",
+     "values": [
+      "1.4"
+     ],
+     "quote": "Version 1.4 reads customer complaints and sorts them into queues."
+    },
+    {
+     "kind": "allowed_purposes",
+     "values": [
+      "choose a queue"
+     ],
+     "quote": "The model may be used to choose a queue for a complaint. It must not be used to write replies to customers."
+    },
+    {
+     "kind": "person_always",
+     "values": [],
+     "quote": "A person reads every complaint after it is sorted."
+    },
+    {
+     "kind": "allowed_data",
+     "values": [
+      "complaint text"
+     ],
+     "quote": "The only approved data source is the text of the complaint."
+    },
+    {
+     "kind": "review_due",
+     "values": [
+      "2027-03-31"
+     ],
+     "quote": "The next review is due by 31 March 2027."
+    },
+    {
+     "kind": "cannot_check",
+     "values": [],
+     "quote": "Complaints in French are sorted less accurately than those in English."
+    }
+   ],
+   "facts": [
+    {
+     "fact": "model_id",
+     "quote": "Model ID: M-031."
+    },
+    {
+     "fact": "version",
+     "quote": "Version 1.4"
+    },
+    {
+     "fact": "developer",
+     "quote": "It uses a language model from a vendor."
+    },
+    {
+     "fact": "risk_rating",
+     "quote": "Model risk rating: Medium."
+    },
+    {
+     "fact": "owner",
+     "quote": "The model owner is Aisha Grant, Client Care."
+    },
+    {
+     "fact": "approved_uses",
+     "quote": "The model may be used to choose a queue for a complaint."
+    },
+    {
+     "fact": "data_sources",
+     "quote": "The only approved data source is the text of the complaint."
+    },
+    {
+     "fact": "reviewer",
+     "quote": "Reviewed by Priya Raman, Model Validation"
+    },
+    {
+     "fact": "review_date",
+     "quote": "on 3 March 2026"
+    },
+    {
+     "fact": "live_date",
+     "quote": "The model went live on 23 March 2026."
+    },
+    {
+     "fact": "next_review",
+     "quote": "The next review is due by 31 March 2027."
+    },
+    {
+     "fact": "limitations",
+     "quote": "Complaints in French are sorted less accurately than those in English."
+    }
+   ]
+  }
+ },
+ "answers": [
+  {
+   "question": "Can the card limit model decide for students?",
+   "reply": {
+    "answer": "No. A person has to decide every student account, whatever the amount.",
+    "quotes": [
+     {
+      "passage": "card-limit/3",
+      "quote": "Student accounts must always be decided by a person."
+     }
+    ],
+    "settled": true
+   }
+  },
+  {
+   "question": "Can the fraud vendor retrain its model?",
+   "reply": {
+    "answer": "Only with approval. The guideline also expects a bank to watch for AI models that adjust themselves.",
+    "quotes": [
+     {
+      "passage": "fraud-screen/6",
+      "quote": "The vendor must not retrain or adjust the model without approval."
+     },
+     {
+      "passage": "E-23/3.6",
+      "quote": "models that adjust themselves"
+     }
+    ],
+    "settled": true
+   }
+  },
+  {
+   "question": "Can the complaint sorter write replies to customers?",
+   "reply": {
+    "answer": "No. It may only choose a queue.",
+    "quotes": [
+     {
+      "passage": "complaint-sorter/2",
+      "quote": "It must not be used to write replies to customers."
+     }
+    ],
+    "settled": true
+   }
+  },
+  {
+   "question": "How accurate is the card limit model for new customers?",
+   "reply": {
+    "answer": "The memo says it is less accurate for customers with under a year of history, but it gives no figure.",
+    "quotes": [
+     {
+      "passage": "card-limit/6",
+      "quote": "The model is less accurate for customers with under one year of history."
+     }
+    ],
+    "settled": false
+   }
+  }
+ ]
+}
